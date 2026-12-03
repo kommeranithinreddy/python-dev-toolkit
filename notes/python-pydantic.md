@@ -575,15 +575,3 @@ These concepts are useful but are not part of the initial coverage:
 * Validating structured LLM outputs.
 
 We will introduce them when they become necessary in actual applications.
-
----
-
-## 14. Current Progress
-
-**Pydantic status: Basic coverage completed.**
-
-The fundamental concepts have been introduced and practised.
-
-This does not mean Pydantic is fully mastered.
-
-Further concepts will be introduced when we start building applications involving APIs, structured LLM responses and agent tools.
